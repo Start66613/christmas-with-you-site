@@ -1,0 +1,24 @@
+Christmas with You | 圣诞夜明信片
+
+Original artwork, music, shaders and adaptations: 小汕 / Start66613.
+The published build grants no blanket licence to reuse the characters, graphics or music.
+Personal art used by permission from Little World (82477a1, 8465f5d), DesktopPet,
+Starlit Path and Skybound Post. No personal photographs are distributed.
+
+This project adapts gesture-Christmas_tree-3d_with_photo by Timo8848,
+https://github.com/Timo8848/gesture-Christmas_tree-3d_with_photo/tree/d5e6ebfe8409161fa7d8ba7cbac501151a5f5b61
+Copyright (c) 2025 Pan  Wang. MIT licence in Timo8848-MIT.txt.
+Changes include the GPU particle layout, normalized gestures with persistence,
+and session-only, bounded photo decoding in place of remote images and manifests.
+
+Three.js r181: MIT, see three.txt. Lucide 0.544.0: ISC and MIT, see lucide.txt.
+Great Vibes lettering: Latin subset of Great Vibes Regular (Google Fonts).
+Copyright 2015 The Great Vibes Pro Project Authors. See GreatVibes.txt (OFL-1.1).
+
+MediaPipe Tasks Vision 0.10.32 (JS and WebAssembly), Google / MediaPipe Authors.
+https://github.com/google-ai-edge/mediapipe
+MediaPipe Hand Landmarker v1 (float16 model bundle), Google.
+https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task
+https://storage.googleapis.com/mediapipe-assets/Model%20Card%20Hand%20Tracking%20%28Lite_Full%29%20with%20Fairness%20Oct%202021.pdf
+Apache License 2.0, see Apache-2.txt. Unmodified WASM and model bundle.
+These are only loaded after the visitor authorizes their camera.
