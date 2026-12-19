@@ -4,6 +4,10 @@ Original artwork, music, shaders and adaptations: 小汕 / Start66613.
 The published build grants no blanket licence to reuse the characters, graphics or music.
 Personal art used by permission from Little World (82477a1, 8465f5d), DesktopPet,
 Starlit Path and Skybound Post. No personal photographs are distributed.
+The engine, coach, postmarks and reduced-size cover/reunion illustrations are
+from Start66613's Bellwhisker Express Relay (8947c09), with permission. The day
+courtyard is from Little World (8465f5d). Lantern and aurora plates, crystal
+score, ice window, tickets, audio and visual effects are composed for this gift.
 
 This project adapts gesture-Christmas_tree-3d_with_photo by Timo8848,
 https://github.com/Timo8848/gesture-Christmas_tree-3d_with_photo/tree/d5e6ebfe8409161fa7d8ba7cbac501151a5f5b61
